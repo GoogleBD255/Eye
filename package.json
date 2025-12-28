@@ -1,0 +1,33 @@
+{
+  "name": "sanjaya",
+  "version": "1.0.0",
+  "description": "Sanjaya - Remote Android Managment Suite",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js",
+    "start": "nodemon index.js"
+  },
+  "author": "K",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.4",
+    "cookie-parser": "^1.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.22.1",
+    "express-async-handler": "^1.2.0",
+    "geoip-lite": "^1.4.10",
+    "lowdb": "^1.0.0",
+    "socket.io": "^2.5.1"
+  },
+  "nodemonConfig": {
+    "ext": "js",
+    "ignore": [
+      "*.test.ts",
+      "db/*"
+    ],
+    "delay": "2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
